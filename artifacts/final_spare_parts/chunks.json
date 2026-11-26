@@ -1,0 +1,128 @@
+[
+  {
+    "id": "199e33d88ce9d4c0",
+    "source": "catalogue.csv",
+    "location": "record 2",
+    "text": "{\"description\": \"seal\", \"part_id\": \"NS-120\", \"series\": \"Lynx A\", \"stock\": \"8\", \"supplier\": \"Slate\", \"unit_credits\": \"12\"}",
+    "row": {
+      "part_id": "NS-120",
+      "description": "seal",
+      "series": "Lynx A",
+      "stock": "8",
+      "unit_credits": "12",
+      "supplier": "Slate"
+    }
+  },
+  {
+    "id": "7c3f7283a4b80c65",
+    "source": "catalogue.csv",
+    "location": "record 3",
+    "text": "{\"description\": \"sleeve\", \"part_id\": \"NS-121\", \"series\": \"Lynx B\", \"stock\": \"11\", \"supplier\": \"Amber\", \"unit_credits\": \"14\"}",
+    "row": {
+      "part_id": "NS-121",
+      "description": "sleeve",
+      "series": "Lynx B",
+      "stock": "11",
+      "unit_credits": "14",
+      "supplier": "Amber"
+    }
+  },
+  {
+    "id": "3d748d58a7d8be75",
+    "source": "catalogue.csv",
+    "location": "record 4",
+    "text": "{\"description\": \"retainer\", \"part_id\": \"NS-122\", \"series\": \"Rill 7\", \"stock\": \"14\", \"supplier\": \"Slate\", \"unit_credits\": \"16\"}",
+    "row": {
+      "part_id": "NS-122",
+      "description": "retainer",
+      "series": "Rill 7",
+      "stock": "14",
+      "unit_credits": "16",
+      "supplier": "Slate"
+    }
+  },
+  {
+    "id": "f13598d096b6d53c",
+    "source": "catalogue.csv",
+    "location": "record 5",
+    "text": "{\"description\": \"gasket\", \"part_id\": \"NS-123\", \"series\": \"Rill 8\", \"stock\": \"17\", \"supplier\": \"Amber\", \"unit_credits\": \"18\"}",
+    "row": {
+      "part_id": "NS-123",
+      "description": "gasket",
+      "series": "Rill 8",
+      "stock": "17",
+      "unit_credits": "18",
+      "supplier": "Amber"
+    }
+  },
+  {
+    "id": "ead9c6208b139f3b",
+    "source": "catalogue.csv",
+    "location": "record 6",
+    "text": "{\"description\": \"plug\", \"part_id\": \"NS-124\", \"series\": \"Cove 3\", \"stock\": \"20\", \"supplier\": \"Slate\", \"unit_credits\": \"20\"}",
+    "row": {
+      "part_id": "NS-124",
+      "description": "plug",
+      "series": "Cove 3",
+      "stock": "20",
+      "unit_credits": "20",
+      "supplier": "Slate"
+    }
+  },
+  {
+    "id": "6366660b7bb46e82",
+    "source": "catalogue.csv",
+    "location": "record 7",
+    "text": "{\"description\": \"collar\", \"part_id\": \"NS-125\", \"series\": \"Cove 4\", \"stock\": \"23\", \"supplier\": \"Amber\", \"unit_credits\": \"22\"}",
+    "row": {
+      "part_id": "NS-125",
+      "description": "collar",
+      "series": "Cove 4",
+      "stock": "23",
+      "unit_credits": "22",
+      "supplier": "Amber"
+    }
+  },
+  {
+    "id": "b118104772b46c6e",
+    "source": "catalogue.csv",
+    "location": "record 8",
+    "text": "{\"description\": \"insert\", \"part_id\": \"NS-126\", \"series\": \"Vale 2\", \"stock\": \"26\", \"supplier\": \"Slate\", \"unit_credits\": \"24\"}",
+    "row": {
+      "part_id": "NS-126",
+      "description": "insert",
+      "series": "Vale 2",
+      "stock": "26",
+      "unit_credits": "24",
+      "supplier": "Slate"
+    }
+  },
+  {
+    "id": "070de1daab0bb9fd",
+    "source": "catalogue.csv",
+    "location": "record 9",
+    "text": "{\"description\": \"coupling\", \"part_id\": \"NS-127\", \"series\": \"Vale 5\", \"stock\": \"29\", \"supplier\": \"Amber\", \"unit_credits\": \"26\"}",
+    "row": {
+      "part_id": "NS-127",
+      "description": "coupling",
+      "series": "Vale 5",
+      "stock": "29",
+      "unit_credits": "26",
+      "supplier": "Amber"
+    }
+  },
+  {
+    "id": "e31608bc3675e742",
+    "source": "compatibility.pdf",
+    "location": "page 1",
+    "text": "Compatibility and release\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nSelection\nMatch the full series including its suffix. Similar descriptions do not authorize\nsubstitution.\nRelease\nThe buyer must record the part ID, exact series and requested quantity before\nrelease. Apply the named supplier's terms.\nShortages\nIf available stock is below requested quantity, refer the line to the buyer for a\nrevised date. No automatic substitute is permitted.",
+    "row": null
+  },
+  {
+    "id": "024298626530b019",
+    "source": "supplier.pdf",
+    "location": "page 1",
+    "text": "Supplier terms\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nAmber\nAmber dispatches stocked lines within four business days after release. Orders of\nmore than 20 units require written confirmation.\nSlate\nSlate dispatches stocked lines within six business days. Split deliveries require\nbuyer approval. Freight is quoted separately.\nPricing\nMultiply catalogue unit credits by quantity for the goods subtotal. No freight rate\nor tax schedule is published.",
+    "row": null
+  }
+]

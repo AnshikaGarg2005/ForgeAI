@@ -1,0 +1,63 @@
+{
+  "crew_welfare": {
+    "local": {
+      "candidate_pass_counts": [
+        5,
+        1
+      ],
+      "development_total": 23,
+      "selected_pass": 5,
+      "holdout_pass": 0,
+      "holdout_total": 5,
+      "request_seconds": 779.6,
+      "baseline_pass": 5
+    },
+    "groq": {
+      "candidate_pass_counts": [
+        23
+      ],
+      "development_total": 23,
+      "selected_pass": 23,
+      "holdout_pass": 4,
+      "holdout_total": 5,
+      "request_seconds": 284.29,
+      "baseline_pass": 23
+    },
+    "hosted_elapsed_seconds": 289.77,
+    "same_cases": {
+      "development": true,
+      "holdout": false
+    }
+  },
+  "spare_parts": {
+    "local": {
+      "candidate_pass_counts": [
+        7,
+        7
+      ],
+      "development_total": 20,
+      "selected_pass": 7,
+      "holdout_pass": 2,
+      "holdout_total": 5,
+      "request_seconds": 731.53,
+      "baseline_pass": 7
+    },
+    "groq": {
+      "candidate_pass_counts": [
+        18,
+        18
+      ],
+      "development_total": 20,
+      "selected_pass": 18,
+      "holdout_pass": 5,
+      "holdout_total": 5,
+      "request_seconds": 593.13,
+      "baseline_pass": 18
+    },
+    "hosted_elapsed_seconds": 594.82,
+    "same_cases": {
+      "development": false,
+      "holdout": true
+    }
+  }
+}

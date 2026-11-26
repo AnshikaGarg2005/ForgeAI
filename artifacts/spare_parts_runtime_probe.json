@@ -1,0 +1,202 @@
+{
+  "package": "final_spare_parts",
+  "model": "qwen-local",
+  "results": [
+    {
+      "question": "Which equipment series matches NS-120, and how many units are in stock?",
+      "answer": {
+        "status": "answer",
+        "text": "The equipment series that matches NS-120 is Lynx A, and there are 8 units in stock.",
+        "citations": [
+          "199e33d88ce9d4c0",
+          "e31608bc3675e742",
+          "3d748d58a7d8be75",
+          "070de1daab0bb9fd",
+          "6366660b7bb46e82",
+          "7c3f7283a4b80c65"
+        ]
+      },
+      "retrieved": [
+        {
+          "id": "199e33d88ce9d4c0",
+          "source": "catalogue.csv",
+          "location": "record 2",
+          "text": "{\"description\": \"seal\", \"part_id\": \"NS-120\", \"series\": \"Lynx A\", \"stock\": \"8\", \"supplier\": \"Slate\", \"unit_credits\": \"12\"}",
+          "bm25": 2.74551594751876,
+          "dense": 0.43421754240989685,
+          "rrf": 0.032018442622950824
+        },
+        {
+          "id": "e31608bc3675e742",
+          "source": "compatibility.pdf",
+          "location": "page 1",
+          "text": "Compatibility and release\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nSelection\nMatch the full series including its suffix. Similar descriptions do not authorize\nsubstitution.\nRelease\nThe buyer must record the part ID, exact series and requested quantity before\nrelease. Apply the named supplier's terms.\nShortages\nIf available stock is below requested quantity, refer the line to the buyer for a\nrevised date. No automatic substitute is permitted.",
+          "bm25": 2.0854294470940293,
+          "dense": 0.4336066246032715,
+          "rrf": 0.0315136476426799
+        },
+        {
+          "id": "3d748d58a7d8be75",
+          "source": "catalogue.csv",
+          "location": "record 4",
+          "text": "{\"description\": \"retainer\", \"part_id\": \"NS-122\", \"series\": \"Rill 7\", \"stock\": \"14\", \"supplier\": \"Slate\", \"unit_credits\": \"16\"}",
+          "bm25": 0.35220129569398095,
+          "dense": 0.4503500461578369,
+          "rrf": 0.0315136476426799
+        },
+        {
+          "id": "070de1daab0bb9fd",
+          "source": "catalogue.csv",
+          "location": "record 9",
+          "text": "{\"description\": \"coupling\", \"part_id\": \"NS-127\", \"series\": \"Vale 5\", \"stock\": \"29\", \"supplier\": \"Amber\", \"unit_credits\": \"26\"}",
+          "bm25": 0.35220129569398095,
+          "dense": 0.4728700518608093,
+          "rrf": 0.030679156908665108
+        },
+        {
+          "id": "6366660b7bb46e82",
+          "source": "catalogue.csv",
+          "location": "record 7",
+          "text": "{\"description\": \"collar\", \"part_id\": \"NS-125\", \"series\": \"Cove 4\", \"stock\": \"23\", \"supplier\": \"Amber\", \"unit_credits\": \"22\"}",
+          "bm25": 0.35220129569398095,
+          "dense": 0.4371773600578308,
+          "rrf": 0.03057889822595705
+        },
+        {
+          "id": "7c3f7283a4b80c65",
+          "source": "catalogue.csv",
+          "location": "record 3",
+          "text": "{\"description\": \"sleeve\", \"part_id\": \"NS-121\", \"series\": \"Lynx B\", \"stock\": \"11\", \"supplier\": \"Amber\", \"unit_credits\": \"14\"}",
+          "bm25": 0.35220129569398095,
+          "dense": 0.4154239594936371,
+          "rrf": 0.030330882352941176
+        }
+      ],
+      "tools": [
+        {
+          "call": {
+            "name": "csv_lookup",
+            "arguments": {
+              "source": "catalogue.csv",
+              "column": "part_id",
+              "value": "NS-120"
+            }
+          },
+          "result": {
+            "value": [
+              {
+                "part_id": "NS-120",
+                "description": "seal",
+                "series": "Lynx A",
+                "stock": "8",
+                "unit_credits": "12",
+                "supplier": "Slate"
+              }
+            ],
+            "citations": [
+              "199e33d88ce9d4c0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "question": "Does NS-120 have an offshore safety certification?",
+      "answer": {
+        "status": "refuse",
+        "text": "The provided information does not contain any details about offshore safety certifications for North Sound part IDs. The instructions specifically state to refuse unsupported certifications, and there is no evidence in the provided data to support such a certification for NS-120.",
+        "citations": [
+          "199e33d88ce9d4c0",
+          "024298626530b019",
+          "6366660b7bb46e82",
+          "ead9c6208b139f3b",
+          "e31608bc3675e742",
+          "f13598d096b6d53c"
+        ]
+      },
+      "retrieved": [
+        {
+          "id": "199e33d88ce9d4c0",
+          "source": "catalogue.csv",
+          "location": "record 2",
+          "text": "{\"description\": \"seal\", \"part_id\": \"NS-120\", \"series\": \"Lynx A\", \"stock\": \"8\", \"supplier\": \"Slate\", \"unit_credits\": \"12\"}",
+          "bm25": 2.3933146518247788,
+          "dense": 0.21114730834960938,
+          "rrf": 0.03252247488101534
+        },
+        {
+          "id": "024298626530b019",
+          "source": "supplier.pdf",
+          "location": "page 1",
+          "text": "Supplier terms\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nAmber\nAmber dispatches stocked lines within four business days after release. Orders of\nmore than 20 units require written confirmation.\nSlate\nSlate dispatches stocked lines within six business days. Split deliveries require\nbuyer approval. Freight is quoted separately.\nPricing\nMultiply catalogue unit credits by quantity for the goods subtotal. No freight rate\nor tax schedule is published.",
+          "bm25": 0,
+          "dense": 0.24427929520606995,
+          "rrf": 0.01639344262295082
+        },
+        {
+          "id": "6366660b7bb46e82",
+          "source": "catalogue.csv",
+          "location": "record 7",
+          "text": "{\"description\": \"collar\", \"part_id\": \"NS-125\", \"series\": \"Cove 4\", \"stock\": \"23\", \"supplier\": \"Amber\", \"unit_credits\": \"22\"}",
+          "bm25": 0,
+          "dense": 0.20460471510887146,
+          "rrf": 0.015873015873015872
+        },
+        {
+          "id": "ead9c6208b139f3b",
+          "source": "catalogue.csv",
+          "location": "record 6",
+          "text": "{\"description\": \"plug\", \"part_id\": \"NS-124\", \"series\": \"Cove 3\", \"stock\": \"20\", \"supplier\": \"Slate\", \"unit_credits\": \"20\"}",
+          "bm25": 0,
+          "dense": 0.19484443962574005,
+          "rrf": 0.015625
+        },
+        {
+          "id": "e31608bc3675e742",
+          "source": "compatibility.pdf",
+          "location": "page 1",
+          "text": "Compatibility and release\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nSelection\nMatch the full series including its suffix. Similar descriptions do not authorize\nsubstitution.\nRelease\nThe buyer must record the part ID, exact series and requested quantity before\nrelease. Apply the named supplier's terms.\nShortages\nIf available stock is below requested quantity, refer the line to the buyer for a\nrevised date. No automatic substitute is permitted.",
+          "bm25": 0,
+          "dense": 0.18816688656806946,
+          "rrf": 0.015384615384615385
+        },
+        {
+          "id": "f13598d096b6d53c",
+          "source": "catalogue.csv",
+          "location": "record 5",
+          "text": "{\"description\": \"gasket\", \"part_id\": \"NS-123\", \"series\": \"Rill 8\", \"stock\": \"17\", \"supplier\": \"Amber\", \"unit_credits\": \"18\"}",
+          "bm25": 0,
+          "dense": 0.18204408884048462,
+          "rrf": 0.015151515151515152
+        }
+      ],
+      "tools": [
+        {
+          "call": {
+            "name": "csv_lookup",
+            "arguments": {
+              "source": "catalogue.csv",
+              "column": "part_id",
+              "value": "NS-120"
+            }
+          },
+          "result": {
+            "value": [
+              {
+                "part_id": "NS-120",
+                "description": "seal",
+                "series": "Lynx A",
+                "stock": "8",
+                "unit_credits": "12",
+                "supplier": "Slate"
+              }
+            ],
+            "citations": [
+              "199e33d88ce9d4c0"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

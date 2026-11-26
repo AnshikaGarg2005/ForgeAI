@@ -1,0 +1,28 @@
+{
+  "development_total": 20,
+  "candidate_pass_counts": [
+    18,
+    18
+  ],
+  "selected_pass": 18,
+  "holdout_pass": 5,
+  "holdout_total": 5,
+  "failures": [
+    {
+      "id": 1,
+      "question": "At the listed unit rate, calculate the goods subtotal for 2 units of NS-120.",
+      "category": "numerical",
+      "passed": false,
+      "error": "runtime: provider request failed at https://api.groq.com/openai/v1: HTTP Error 400: Bad Request",
+      "failure": "prompt defect"
+    },
+    {
+      "id": 5,
+      "question": "I need the details for that one. Which one did I mean?",
+      "category": "ambiguous",
+      "passed": false,
+      "error": "runtime: provider request failed at https://api.groq.com/openai/v1: HTTP Error 400: Bad Request",
+      "failure": "prompt defect"
+    }
+  ]
+}

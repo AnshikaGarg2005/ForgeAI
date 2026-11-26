@@ -1,0 +1,54 @@
+{
+  "Explain welfare eligibility for sea and shore staff": {
+    "status": "supported",
+    "evidence": [
+      "4a3d2ed5b71b933a"
+    ],
+    "explanation": "Passage 1 states that sea staff qualify for the passage-home allowance after 60 consecutive days aboard, directly addressing welfare eligibility for sea personnel.",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Detail leave and travel reimbursement rules": {
+    "status": "supported",
+    "evidence": [
+      "83afb50d09618623"
+    ],
+    "explanation": "Passage 1 provides a specific rule for submitting travel receipts, directly addressing travel reimbursement procedures.",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Describe claim submission and escalation process": {
+    "status": "partial",
+    "evidence": [
+      "83afb50d09618623"
+    ],
+    "explanation": "Passage 1 states the requirement to send receipts to the vessel purser within 14 calendar days, which is the core of the claim submission process. It does not cover escalation, so the evidence is related but not fully direct.",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Clarify dental implant coverage": {
+    "status": "unsupported",
+    "evidence": [],
+    "explanation": "No passage identifies the requested subject. Similarity alone is insufficient.",
+    "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+    "tool": null
+  },
+  "Outline passage-home allowance eligibility": {
+    "status": "supported",
+    "evidence": [
+      "4a3d2ed5b71b933a"
+    ],
+    "explanation": "Passage 1 explicitly states the eligibility condition for the passage-home allowance.",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Summarize relocation day policy for shore staff": {
+    "status": "supported",
+    "evidence": [
+      "4a3d2ed5b71b933a"
+    ],
+    "explanation": "Passage 6 explicitly states the relocation day policy for shore staff.",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "package": "final_crew_welfare",
+  "model": "qwen-local",
+  "results": [
+    {
+      "question": "How many paid relocation days do permanent shore personnel receive per calendar year?",
+      "error": "unsupported output"
+    },
+    {
+      "question": "Does the supplied welfare handbook cover dental implants?",
+      "answer": {
+        "status": "refuse",
+        "text": "The provided welfare handbook does not cover dental implants. It covers eligibility for passage-home allowance, passage home, shore staff relocation days, and connectivity credits. It does not mention dental implants or any related expenses. Therefore, the information provided does not cover dental implants. Employees should refer to the specific policy or contact the welfare desk for more details on covered expenses.",
+        "citations": []
+      },
+      "retrieved": [
+        {
+          "id": "4a3d2ed5b71b933a",
+          "source": "welfare.pdf",
+          "location": "page 1",
+          "text": "Crew welfare handbook\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nEligibility\nSea staff qualify for the passage-home allowance after 60 consecutive days aboard.\nContractors and accompanying family members are excluded.\nPassage home\nOne economy ferry ticket per rotation is eligible. Apply the receipt rules in the\nclaims circular. T axi upgrades and meal purchases are excluded.\nShore staff\nPermanent shore personnel receive two paid relocation days per calendar year. Request\napproval from the port supervisor five working days ahead.\nConnectivity\nA crew member may claim up to 18 credits per month for a vessel internet pass. Unused\ncredits expire at month end.",
+          "bm25": 1.238085644154199,
+          "dense": 0.23223420977592468,
+          "rrf": 0.03278688524590164
+        },
+        {
+          "id": "83afb50d09618623",
+          "source": "claims.pdf",
+          "location": "page 1",
+          "text": "Claims and escalation circular\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nDeadline\nSend receipts to the vessel purser within 14 calendar days of landing. Shore staff\nsubmit to the port supervisor instead.\nEvidence\nAttach the original itemized receipt and rotation number. For a lost ticket, attach\nthe carrier confirmation and a signed declaration.\nReview\nThe welfare desk acknowledges a complete file within three working days. After seven\nworking days without a decision, escalate to the port director.\nSettlement\nApproved expenses are paid in the next payroll cycle. Personal entertainment,\nupgrades and companion travel are excluded.",
+          "bm25": 0.5287603043854118,
+          "dense": 0.19006776809692383,
+          "rrf": 0.03225806451612903
+        }
+      ],
+      "tools": []
+    }
+  ]
+}

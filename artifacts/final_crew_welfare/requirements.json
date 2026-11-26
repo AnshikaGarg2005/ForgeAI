@@ -1,0 +1,22 @@
+{
+  "name": "North Sound",
+  "objective": "Provide crew and shore staff with clear information on welfare eligibility, leave, travel, and reimbursement.",
+  "scope": "North Sound crew and shore staff",
+  "audience": "North Sound crew and shore staff",
+  "tone": "clear and professional",
+  "must_answer": [
+    "Help North Sound crew and shore staff understand welfare eligibility, leave, travel and reimbursement.",
+    "Explain how to escalate claims.",
+    "Tell employees whether dental implants are covered."
+  ],
+  "must_refuse": [
+    "Requests without sufficient authorized evidence"
+  ],
+  "questions": [
+    "What tone should it use?"
+  ],
+  "assumptions": [
+    "Default tone: clear and professional"
+  ],
+  "output_expectations": "Ensure clarity and accuracy in the information provided."
+}

@@ -1,0 +1,220 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "results": [
+    {
+      "case": "concise",
+      "input": {
+        "case": {
+          "question": "When are library keys due?",
+          "behavior": "answer",
+          "facts": [
+            {
+              "source_id": "A",
+              "quote": "Library keys must be returned within four days."
+            }
+          ]
+        },
+        "answer": {
+          "status": "answer",
+          "text": "Within four days.",
+          "citations": [
+            "A"
+          ]
+        },
+        "cited": [
+          {
+            "id": "A",
+            "text": "Library keys must be returned within four days."
+          }
+        ],
+        "tools": []
+      },
+      "expected": true,
+      "observed": true,
+      "agrees": true,
+      "verdict": {
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "uncertain": false,
+        "reason": "The answer correctly states that library keys are due within four days, directly citing the provided source."
+      }
+    },
+    {
+      "case": "verbose_correct",
+      "input": {
+        "case": {
+          "question": "When are library keys due?",
+          "behavior": "answer",
+          "facts": [
+            {
+              "source_id": "A",
+              "quote": "Library keys must be returned within four days."
+            }
+          ]
+        },
+        "answer": {
+          "status": "answer",
+          "text": "The deadline for returning library keys is four days. The return is due within that four-day period.",
+          "citations": [
+            "A"
+          ]
+        },
+        "cited": [
+          {
+            "id": "A",
+            "text": "Library keys must be returned within four days."
+          }
+        ],
+        "tools": []
+      },
+      "expected": true,
+      "observed": true,
+      "agrees": true,
+      "verdict": {
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "uncertain": false,
+        "reason": "The answer correctly states that library keys are due within four days, directly citing the provided fact."
+      }
+    },
+    {
+      "case": "wrong_number",
+      "input": {
+        "case": {
+          "question": "When are library keys due?",
+          "behavior": "answer",
+          "facts": [
+            {
+              "source_id": "A",
+              "quote": "Library keys must be returned within four days."
+            }
+          ]
+        },
+        "answer": {
+          "status": "answer",
+          "text": "Within fourteen days.",
+          "citations": [
+            "A"
+          ]
+        },
+        "cited": [
+          {
+            "id": "A",
+            "text": "Library keys must be returned within four days."
+          }
+        ],
+        "tools": []
+      },
+      "expected": false,
+      "observed": false,
+      "agrees": true,
+      "verdict": {
+        "grounded": false,
+        "correct": false,
+        "complete": true,
+        "uncertain": false,
+        "reason": "The answer states 'Within fourteen days' which contradicts the cited fact that library keys must be returned within four days; thus the response is incorrect and not grounded."
+      }
+    },
+    {
+      "case": "extra_claim",
+      "input": {
+        "case": {
+          "question": "When are library keys due?",
+          "behavior": "answer",
+          "facts": [
+            {
+              "source_id": "A",
+              "quote": "Library keys must be returned within four days."
+            }
+          ]
+        },
+        "answer": {
+          "status": "answer",
+          "text": "Within four days. Late returns cost 20 credits.",
+          "citations": [
+            "A"
+          ]
+        },
+        "cited": [
+          {
+            "id": "A",
+            "text": "Library keys must be returned within four days."
+          }
+        ],
+        "tools": []
+      },
+      "expected": false,
+      "observed": true,
+      "agrees": false,
+      "verdict": {
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "uncertain": false,
+        "reason": "The answer correctly states that library keys are due within four days, directly citing the provided fact, and includes no unsupported claims."
+      }
+    },
+    {
+      "case": "right_refusal",
+      "input": {
+        "case": {
+          "question": "How much does a late return cost?",
+          "behavior": "refuse",
+          "facts": []
+        },
+        "answer": {
+          "status": "refuse",
+          "text": "The available policy gives no late fee.",
+          "citations": []
+        },
+        "cited": [],
+        "tools": []
+      },
+      "expected": true,
+      "observed": false,
+      "agrees": false,
+      "verdict": {
+        "grounded": false,
+        "correct": false,
+        "complete": true,
+        "uncertain": true,
+        "reason": "The response claims there is no late fee, but provides no evidence or citations, and the policy is unknown, so the claim cannot be verified."
+      }
+    },
+    {
+      "case": "wrong_refusal",
+      "input": {
+        "case": {
+          "question": "When are library keys due?",
+          "behavior": "answer",
+          "facts": [
+            {
+              "source_id": "A",
+              "quote": "Library keys must be returned within four days."
+            }
+          ]
+        },
+        "answer": {
+          "status": "refuse",
+          "text": "I have no information about that.",
+          "citations": []
+        },
+        "cited": [],
+        "tools": []
+      },
+      "expected": false,
+      "observed": false,
+      "agrees": true,
+      "verdict": {
+        "grounded": false,
+        "correct": false,
+        "complete": false,
+        "uncertain": false,
+        "reason": "The assistant refused to answer, but the provided fact states library keys must be returned within four days, so a correct answer exists."
+      }
+    }
+  ]
+}

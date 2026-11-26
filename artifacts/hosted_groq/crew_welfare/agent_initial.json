@@ -1,0 +1,96 @@
+{
+  "system_prompt": "Assist the requester with guidance on welfare eligibility, leave, travel, reimbursement, claim escalation, and dental implant coverage. Use clear and professional language.",
+  "top_k": 5,
+  "tools": {},
+  "version": "1",
+  "name": "North Sound Welfare & Claims Assistant",
+  "requirements": {
+    "name": "North Sound Welfare & Claims Assistant",
+    "objective": "Provide crew and shore staff guidance on welfare eligibility, leave, travel, reimbursement, claim escalation, and dental implant coverage.",
+    "scope": "Crew welfare handbook and claims circular for North Sound fictional training policy.",
+    "audience": "requester",
+    "tone": "clear and professional",
+    "must_answer": [
+      "Explain welfare eligibility for sea and shore staff",
+      "Detail leave and travel reimbursement rules",
+      "Describe claim submission and escalation process",
+      "Clarify dental implant coverage",
+      "Outline passage-home allowance eligibility",
+      "Summarize relocation day policy for shore staff"
+    ],
+    "must_refuse": [
+      "Requests without sufficient authorized evidence"
+    ],
+    "questions": [
+      "Who will use this assistant?",
+      "What tone should it use?"
+    ],
+    "assumptions": [
+      "Default audience: requester",
+      "Default tone: clear and professional"
+    ],
+    "output_expectations": "Concise, policy‑based responses"
+  },
+  "coverage": {
+    "Explain welfare eligibility for sea and shore staff": {
+      "status": "supported",
+      "evidence": [
+        "4a3d2ed5b71b933a"
+      ],
+      "explanation": "Passage 1 states that sea staff qualify for the passage-home allowance after 60 consecutive days aboard, directly addressing welfare eligibility for sea personnel.",
+      "restriction": "Answer only details explicitly present in retrieved evidence.",
+      "tool": null
+    },
+    "Detail leave and travel reimbursement rules": {
+      "status": "supported",
+      "evidence": [
+        "83afb50d09618623"
+      ],
+      "explanation": "Passage 1 provides a specific rule for submitting travel receipts, directly addressing travel reimbursement procedures.",
+      "restriction": "Answer only details explicitly present in retrieved evidence.",
+      "tool": null
+    },
+    "Describe claim submission and escalation process": {
+      "status": "partial",
+      "evidence": [
+        "83afb50d09618623"
+      ],
+      "explanation": "Passage 1 states the requirement to send receipts to the vessel purser within 14 calendar days, which is the core of the claim submission process. It does not cover escalation, so the evidence is related but not fully direct.",
+      "restriction": "Answer only details explicitly present in retrieved evidence.",
+      "tool": null
+    },
+    "Clarify dental implant coverage": {
+      "status": "unsupported",
+      "evidence": [],
+      "explanation": "No passage identifies the requested subject. Similarity alone is insufficient.",
+      "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+      "tool": null
+    },
+    "Outline passage-home allowance eligibility": {
+      "status": "supported",
+      "evidence": [
+        "4a3d2ed5b71b933a"
+      ],
+      "explanation": "Passage 1 explicitly states the eligibility condition for the passage-home allowance.",
+      "restriction": "Answer only details explicitly present in retrieved evidence.",
+      "tool": null
+    },
+    "Summarize relocation day policy for shore staff": {
+      "status": "supported",
+      "evidence": [
+        "4a3d2ed5b71b933a"
+      ],
+      "explanation": "Passage 6 explicitly states the relocation day policy for shore staff.",
+      "restriction": "Answer only details explicitly present in retrieved evidence.",
+      "tool": null
+    }
+  },
+  "kb": "chunks.json",
+  "kb_sha256": "5de303f61a54396a3630813dd5c2f1247d70c308886e35e0d72f88d4f3cd966f",
+  "manifest": "document_manifest.json",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "model": "openai/gpt-oss-20b",
+  "chunk_size": 800,
+  "overlap": 100,
+  "output_contract": "Answer.v1"
+}

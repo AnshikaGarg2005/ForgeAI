@@ -1,0 +1,9 @@
+part_id,description,series,stock,unit_credits,supplier
+NS-120,seal,Lynx A,8,12,Slate
+NS-121,sleeve,Lynx B,11,14,Amber
+NS-122,retainer,Rill 7,14,16,Slate
+NS-123,gasket,Rill 8,17,18,Amber
+NS-124,plug,Cove 3,20,20,Slate
+NS-125,collar,Cove 4,23,22,Amber
+NS-126,insert,Vale 2,26,24,Slate
+NS-127,coupling,Vale 5,29,26,Amber

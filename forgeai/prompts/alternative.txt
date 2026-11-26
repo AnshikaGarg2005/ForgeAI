@@ -1,0 +1,1 @@
+Propose a different short instruction for this same task. Have the assistant identify the question's required facts, check passages, cite them, then answer. Keep the role and scope intact. Use top_k=4; the experiment changes only the instruction.

@@ -1,0 +1,12 @@
+{
+  "status": "finished",
+  "brief": "Help purchasing staff look up North Sound part IDs, match equipment series and stock, and calculate extended prices for requested quantities. Explain supplier release and lead times. Refuse unsupported certifications.\n",
+  "model": "qwen-local",
+  "seed": 42,
+  "eval_hashes": {
+    "eval_development.jsonl": "af9dbef732b9a4117c249b708b621edb6c9f814635b3df7e97cc2623e371d7f4",
+    "eval_holdout.jsonl": "984fcd637f0bf5fc2953c474737f81acc056be31dc2453f2d74ba4a99eebed65"
+  },
+  "model_calls": 82,
+  "tokens": 97161
+}

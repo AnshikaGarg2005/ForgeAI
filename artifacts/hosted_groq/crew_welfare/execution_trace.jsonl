@@ -1,0 +1,64 @@
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.76, "stage": "intake", "tokens": 1251}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.615, "stage": "evidence", "tokens": 683}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 1.0, "stage": "evidence", "tokens": 885}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 1.91, "stage": "evidence", "tokens": 929}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.606, "stage": "evidence", "tokens": 602}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.725, "stage": "evidence", "tokens": 607}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.609, "stage": "evidence", "tokens": 616}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.551, "stage": "blueprint", "tokens": 452}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.787, "stage": "answer", "tokens": 781}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.554, "stage": "judge", "tokens": 775}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.384, "stage": "answer", "tokens": 756}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.47, "stage": "judge", "tokens": 781}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 6.364, "stage": "answer", "tokens": 732}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 2.971, "stage": "judge", "tokens": 537}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 7.118, "stage": "answer", "tokens": 807}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 8.188, "stage": "judge", "tokens": 1115}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.854, "stage": "answer", "tokens": 794}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 4.158, "stage": "judge", "tokens": 831}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 4.42, "stage": "answer", "tokens": 809}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 9.921, "stage": "judge", "tokens": 1093}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 3.928, "stage": "answer", "tokens": 852}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 6.904, "stage": "judge", "tokens": 985}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 7.062, "stage": "answer", "tokens": 879}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 7.022, "stage": "judge", "tokens": 1151}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.713, "stage": "answer", "tokens": 723}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 4.055, "stage": "judge", "tokens": 529}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 3.795, "stage": "answer", "tokens": 767}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 5.994, "stage": "judge", "tokens": 814}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 4.913, "stage": "answer", "tokens": 908}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 10.125, "stage": "judge", "tokens": 1253}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 6.726, "stage": "answer", "tokens": 731}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 3.038, "stage": "judge", "tokens": 521}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 7.33, "stage": "answer", "tokens": 721}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "seconds": 0.524, "stage": "judge", "tokens": 606}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 7.828, "stage": "answer", "tokens": 756}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.874, "stage": "judge", "tokens": 745}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 6.109, "stage": "answer", "tokens": 781}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 1.455, "stage": "judge", "tokens": 796}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.783, "stage": "answer", "tokens": 769}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.852, "stage": "judge", "tokens": 776}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 4.074, "stage": "answer", "tokens": 792}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 2.582, "stage": "judge", "tokens": 817}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 3.879, "stage": "answer", "tokens": 821}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 5.197, "stage": "judge", "tokens": 1226}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 3.465, "stage": "answer", "tokens": 762}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.832, "stage": "judge", "tokens": 808}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 4.707, "stage": "answer", "tokens": 809}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 6.92, "stage": "judge", "tokens": 1127}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 4.159, "stage": "answer", "tokens": 829}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 7.577, "stage": "judge", "tokens": 1094}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.727, "stage": "answer", "tokens": 766}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 3.143, "stage": "judge", "tokens": 825}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.772, "stage": "answer", "tokens": 871}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 8.89, "stage": "judge", "tokens": 1085}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.747, "stage": "answer", "tokens": 771}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.802, "stage": "judge", "tokens": 811}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 2, "seconds": 3.956, "stage": "answer", "tokens": 766}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.066, "stage": "judge", "tokens": 809}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 3.924, "stage": "answer", "tokens": 937}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 5.885, "stage": "judge", "tokens": 1130}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 6.704, "stage": "answer", "tokens": 782}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 1.873, "stage": "judge", "tokens": 790}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 3.738, "stage": "answer", "tokens": 786}
+{"attempt": 1, "estimated": false, "model": "openai/gpt-oss-20b", "rate_limit_retries": 1, "seconds": 1.677, "stage": "judge", "tokens": 768}

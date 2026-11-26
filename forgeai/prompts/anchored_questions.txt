@@ -1,0 +1,1 @@
+For each indexed factual passage generate ONE natural, self-contained user question answered by that passage. Include the subject in the question. Never supply the answer in the question. Avoid referring to 'this passage' or 'the text'. Preserve the integer index and end each question with a question mark. Return only the items requested.

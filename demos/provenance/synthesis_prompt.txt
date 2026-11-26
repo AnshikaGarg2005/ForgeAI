@@ -1,0 +1,52 @@
+### Demo A: Maritime Crew Welfare and Shore Staff Policy Assistant
+
+Create a fictional maritime organization with synthetic policy documents covering topics such as:
+
+- Crew welfare.
+- Shore staff leave.
+- Reimbursement.
+- Eligibility.
+- Travel policy.
+- Escalation procedures.
+
+Use multiple PDF documents.
+
+Include realistic cross-document dependencies, explicit exclusions, and questions that cannot be answered from the available policies.
+
+The expected agent should provide grounded policy answers and appropriate refusals.
+
+### Demo B: Maritime Spare Parts Procurement and Compatibility Assistant
+
+Create a different fictional maritime engineering domain using:
+
+- Structured spare-parts catalogue CSV.
+- Supplier terms PDF.
+- Compatibility and procurement guidelines PDF.
+
+Include realistic synthetic information such as:
+
+- Part identifiers.
+- Equipment compatibility.
+- Stock quantities.
+- Unit prices.
+- Lead times.
+- Supplier restrictions.
+- Quantity-based calculations.
+- Missing specifications.
+
+The agent should use structured CSV lookup and calculator tools when justified.
+
+Do not imply that synthetic data represents actual maritime regulations or real equipment safety certifications.
+
+The two demos must exercise substantially different retrieval, reasoning, and tool-selection behaviors.
+
+Commit all document-synthesis prompts.
+
+Clearly label synthetic documents.
+
+Run both demos through the exact same generic factory.
+
+Do not create special-case code for either demo.
+
+Persist the complete real execution artifacts.
+

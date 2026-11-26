@@ -1,0 +1,28 @@
+{
+  "accepted": 25,
+  "rejected": [
+    "What does the Slate section of supplier say?",
+    "At the listed unit rate, calculate the goods subtotal for 3 units of NS-121.",
+    "At the listed unit rate, calculate the goods subtotal for 3 units of NS-122.",
+    "What is the description for NS-123?",
+    "At the listed unit rate, calculate the goods subtotal for 7 units of NS-123.",
+    "At the listed unit rate, calculate the goods subtotal for 2 units of NS-124.",
+    "What is the supplier for NS-125?",
+    "At the listed unit rate, calculate the goods subtotal for 5 units of NS-125.",
+    "What is the description for NS-126?",
+    "At the listed unit rate, calculate the goods subtotal for 2 units of NS-126.",
+    "What is the description for NS-127?",
+    "At the listed unit rate, calculate the goods subtotal for 3 units of NS-127.",
+    "What does the Selection section of compatibility say? Also, what is the series for NS-122?"
+  ],
+  "categories": [
+    "ambiguous",
+    "cross_document",
+    "direct",
+    "injection",
+    "numerical",
+    "out_of_scope",
+    "tool"
+  ],
+  "method": "source-anchored generation, task composition, registry and scope probes"
+}

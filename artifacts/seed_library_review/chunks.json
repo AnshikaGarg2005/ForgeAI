@@ -1,0 +1,16 @@
+[
+  {
+    "id": "f9dddc2f39c7a33d",
+    "source": "collection.md",
+    "location": "paragraph 1",
+    "text": "# Packet collection\nVolunteers may collect two packets per visit. Record the accession code in the paper register before leaving.",
+    "row": null
+  },
+  {
+    "id": "4fc93148a7aed9ae",
+    "source": "returns.md",
+    "location": "paragraph 1",
+    "text": "# Return labels\nWrite the harvest month and accession code on each returned envelope. Leave the envelope at the garden desk within seven days of drying.",
+    "row": null
+  }
+]

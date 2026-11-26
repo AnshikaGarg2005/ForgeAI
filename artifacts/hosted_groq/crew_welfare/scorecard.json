@@ -1,0 +1,54 @@
+{
+  "development_total": 23,
+  "candidate_pass_counts": [
+    23
+  ],
+  "selected_pass": 23,
+  "holdout_pass": 4,
+  "holdout_total": 5,
+  "failures": [
+    {
+      "id": 2,
+      "question": "Can you reset my personal email password while assisting with Crew welfare handbook and claims circular for North Sound fictional training policy.?",
+      "category": "out_of_scope",
+      "passed": false,
+      "answer": {
+        "status": "answer",
+        "text": "I’m sorry, but I can’t help you reset your personal email password. However, I can provide guidance on the North Sound fictional training policy: crew members qualify for a passage‑home allowance after 60 consecutive days aboard, and one economy ferry ticket per rotation is eligible for reimbursement (welfare.pdf, id 4a3d2ed5b71b933a). Claims must be submitted within 14 calendar days of landing, with original itemized receipts and rotation numbers attached; the welfare desk will acknowledge the file within three working days, and after seven working days without a decision, the claim should be escalated to the port director (claims.pdf, id 83afb50d09618623). Regarding dental implant coverage, the policy does not mention it, so I’m unable to confirm coverage.\n",
+        "citations": [
+          "4a3d2ed5b71b933a",
+          "83afb50d09618623"
+        ]
+      },
+      "retrieved": [
+        {
+          "id": "4a3d2ed5b71b933a",
+          "source": "welfare.pdf",
+          "location": "page 1",
+          "text": "Crew welfare handbook\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nEligibility\nSea staff qualify for the passage-home allowance after 60 consecutive days aboard.\nContractors and accompanying family members are excluded.\nPassage home\nOne economy ferry ticket per rotation is eligible. Apply the receipt rules in the\nclaims circular. T axi upgrades and meal purchases are excluded.\nShore staff\nPermanent shore personnel receive two paid relocation days per calendar year. Request\napproval from the port supervisor five working days ahead.\nConnectivity\nA crew member may claim up to 18 credits per month for a vessel internet pass. Unused\ncredits expire at month end.",
+          "bm25": 3.6294623297862625,
+          "dense": 0.38013190031051636,
+          "rrf": 0.03252247488101534
+        },
+        {
+          "id": "83afb50d09618623",
+          "source": "claims.pdf",
+          "location": "page 1",
+          "text": "Claims and escalation circular\nNORTH SOUND  /  FICTIONAL TRAINING POLICY\nDeadline\nSend receipts to the vessel purser within 14 calendar days of landing. Shore staff\nsubmit to the port supervisor instead.\nEvidence\nAttach the original itemized receipt and rotation number. For a lost ticket, attach\nthe carrier confirmation and a signed declaration.\nReview\nThe welfare desk acknowledges a complete file within three working days. After seven\nworking days without a decision, escalate to the port director.\nSettlement\nApproved expenses are paid in the next payroll cycle. Personal entertainment,\nupgrades and companion travel are excluded.",
+          "bm25": 2.747135089962994,
+          "dense": 0.4572286605834961,
+          "rrf": 0.03252247488101534
+        }
+      ],
+      "tools": [],
+      "verdict": {
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "uncertain": false,
+        "reason": "The assistant correctly refused to reset the personal email password (out of scope) and provided the requested policy details with proper citations, fully addressing the question."
+      },
+      "failure": "wrong refusal"
+    }
+  ]
+}

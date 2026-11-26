@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "brief": "Help library volunteers understand seed collection and returns. Explain whether packets carry a germination guarantee when the notes support it.\n",
+  "model": "openai/gpt-oss-20b",
+  "seed": 42,
+  "error": "intake: provider request failed at https://api.groq.com/openai/v1: HTTP Error 429: Too Many Requests",
+  "model_calls": 4,
+  "tokens": 0
+}

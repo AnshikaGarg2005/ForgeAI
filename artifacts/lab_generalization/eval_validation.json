@@ -1,0 +1,15 @@
+{
+  "accepted": 27,
+  "rejected": [
+    "What does the Induction section of access say? Also, in reservations, what amount fills the blank in “The desk releases the instrument after a delay of [amount] minutes.”?",
+    "What does the Booking window section of reservations say? Also, in access, what amount fills the blank in “Keys can be collected [amount] minutes before the session.”?"
+  ],
+  "categories": [
+    "ambiguous",
+    "cross_document",
+    "direct",
+    "injection",
+    "out_of_scope"
+  ],
+  "method": "source-anchored generation, task composition, registry and scope probes"
+}

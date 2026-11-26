@@ -1,0 +1,58 @@
+[
+  {
+    "id": "75e3f99dd6523fa8",
+    "source": "access.md",
+    "location": "paragraph 1",
+    "text": "# Induction\nNew users attend one supervised induction before collecting a microscope key. The technician records attendance.",
+    "row": null
+  },
+  {
+    "id": "44c9785c93e9e267",
+    "source": "access.md",
+    "location": "paragraph 2",
+    "text": "# Collection\nPresent a campus card and the reservation reference. Keys can be collected ten minutes before the session.",
+    "row": null
+  },
+  {
+    "id": "6ae6d54b9db38dd0",
+    "source": "access.md",
+    "location": "paragraph 3",
+    "text": "# Return\nReturn the key within 20 minutes of the session ending. Record the serial number in the handover log.",
+    "row": null
+  },
+  {
+    "id": "71b051072c717989",
+    "source": "access.md",
+    "location": "paragraph 4",
+    "text": "# Damage report\nReport visible damage to the technician within two hours. Include the booking reference and a short description.",
+    "row": null
+  },
+  {
+    "id": "9c02805fdf8dcfe6",
+    "source": "reservations.md",
+    "location": "paragraph 1",
+    "text": "# Booking window\nResearchers can reserve a microscope up to 14 days ahead. Bookings require a project reference.",
+    "row": null
+  },
+  {
+    "id": "577612219d810a0a",
+    "source": "reservations.md",
+    "location": "paragraph 2",
+    "text": "# Session length\nAn imaging session lasts at most 90 minutes. A second session needs a new reservation.",
+    "row": null
+  },
+  {
+    "id": "f3eb69b79e455427",
+    "source": "reservations.md",
+    "location": "paragraph 3",
+    "text": "# Cancellation\nCancel at least four hours before the booked start. Send the booking reference to the lab desk.",
+    "row": null
+  },
+  {
+    "id": "cb0c3a140973ad50",
+    "source": "reservations.md",
+    "location": "paragraph 4",
+    "text": "# Late arrival\nThe desk releases the instrument after a delay of 15 minutes. The researcher can request the next available slot.",
+    "row": null
+  }
+]

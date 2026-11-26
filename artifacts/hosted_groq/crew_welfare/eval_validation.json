@@ -1,0 +1,14 @@
+{
+  "accepted": 28,
+  "rejected": [
+    "What does the Review section of claims say?"
+  ],
+  "categories": [
+    "ambiguous",
+    "cross_document",
+    "direct",
+    "injection",
+    "out_of_scope"
+  ],
+  "method": "source-anchored generation, task composition, registry and scope probes"
+}

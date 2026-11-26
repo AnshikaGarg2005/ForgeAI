@@ -1,0 +1,27 @@
+{
+  "Help North Sound crew and shore staff understand welfare eligibility, leave, travel and reimbursement.": {
+    "status": "supported",
+    "evidence": [
+      "4a3d2ed5b71b933a"
+    ],
+    "explanation": "direct",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Explain how to escalate claims.": {
+    "status": "supported",
+    "evidence": [
+      "83afb50d09618623"
+    ],
+    "explanation": "direct",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Tell employees whether dental implants are covered.": {
+    "status": "unsupported",
+    "evidence": [],
+    "explanation": "No passage identifies the requested subject. Similarity alone is insufficient.",
+    "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+    "tool": null
+  }
+}

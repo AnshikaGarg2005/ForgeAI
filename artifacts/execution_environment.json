@@ -1,0 +1,35 @@
+{
+  "model_file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+  "model_sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+  "llama_cpp": "b12686 / 82dd97047",
+  "context_per_slot": 8192,
+  "slots": 2,
+  "temperature": 0,
+  "seed": 42,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_snapshot": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "python": "3.12.7",
+  "architecture": "arm64",
+  "dependencies": {
+    "pydantic": "2.9.2",
+    "pypdf": "6.0.0",
+    "numpy": "1.26.4",
+    "sentence-transformers": "5.1.0",
+    "transformers": "4.46.3",
+    "torch": "2.2.2",
+    "pytest": "7.4.4",
+    "ruff": "0.16.10"
+  },
+  "prompts": {
+    "audit.txt": "236085281f7a93fdc116fb14167f8b341c7163d286c40362703c18e65b0e39c4",
+    "runtime.txt": "1479a444bd676bca38a6009c4407514751f55a2c38e20e147d695adfb34c4455",
+    "blueprint.txt": "c347570cefd9b8f62594fcb371f86544aa283d14afbc63185f151950506f3674",
+    "anchored_questions.txt": "d528c2a391dbc2309b6edb28c1db497883d6fdd87992d02ba74fc88221edfbae",
+    "judge.txt": "c21f72554664d28c515d4856870c47a357c4ab8bce53e1595278fcf5e5d8211b",
+    "intake.txt": "20d31766b4156dfdfd9d3498f68077b363e238ceead47581a2fae6ba6e03148f",
+    "coverage.txt": "40f192d7aecf576fd94020d28f18a6bea7d00b3e3d07ac7570f7116e720a68d8",
+    "evidence.txt": "e394be192f6f5d972b9586decc90c111e48a729fc5dbe0feeef065a1c7d5535f",
+    "answer.txt": "875a6cd53e127412f0d654459bf4f3e52408dd8a442c0e7dedb89100da343687",
+    "cases.txt": "edcc426028d11840502964cff708f072215ca0e8eeb3984270468c1e99727632"
+  }
+}

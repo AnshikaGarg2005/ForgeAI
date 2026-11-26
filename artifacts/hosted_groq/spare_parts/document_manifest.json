@@ -1,0 +1,20 @@
+[
+  {
+    "source": "catalogue.csv",
+    "sha256": "01203c6066fd44cce7202644d0adefa173305980ae8ad9579cf375958e122f37",
+    "status": "indexed",
+    "chunks": 8
+  },
+  {
+    "source": "compatibility.pdf",
+    "sha256": "96b735b14f890e735e1e8e4ca62610a2a9508d79e5e1c5dbe21f6e3cf72d3806",
+    "status": "indexed",
+    "chunks": 1
+  },
+  {
+    "source": "supplier.pdf",
+    "sha256": "d1f0ccac069230222f7f9f1d539619f2b3caf3b0efaf31f05fa9d4d97e3af228",
+    "status": "indexed",
+    "chunks": 1
+  }
+]

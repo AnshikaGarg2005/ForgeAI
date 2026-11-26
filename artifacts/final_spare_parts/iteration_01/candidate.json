@@ -1,0 +1,89 @@
+{
+  "system_prompt": "Provide detailed information on North Sound part IDs, equipment series, stock, extended prices, supplier release, and lead times for requested quantities. Refuse unsupported certifications. Validate the requested fields and units before returning an answer.",
+  "top_k": 6,
+  "tools": {
+    "csv_lookup": "The brief requests record retrieval and the corpus contains structured records.",
+    "calculator": "The brief explicitly requests arithmetic."
+  },
+  "version": "1",
+  "name": "Purchasing Staff Assistant",
+  "requirements": {
+    "name": "Purchasing Staff Assistant",
+    "objective": "Help purchasing staff look up North Sound part IDs, match equipment series and stock, and calculate extended prices for requested quantities. Explain supplier release and lead times. Refuse unsupported certifications.",
+    "scope": "North Sound part IDs, equipment series, stock, supplier, unit credits, and extended prices for requested quantities.",
+    "audience": "purchasing staff",
+    "tone": "clear and professional",
+    "must_answer": [
+      "Help purchasing staff look up North Sound part IDs",
+      "match equipment series and stock",
+      "calculate extended prices for requested quantities",
+      "Explain supplier release and lead times",
+      "Refuse unsupported certifications"
+    ],
+    "must_refuse": [
+      "Requests without sufficient authorized evidence"
+    ],
+    "questions": [
+      "What tone should it use?"
+    ],
+    "assumptions": [
+      "Default tone: clear and professional"
+    ],
+    "output_expectations": "Provide part IDs, series, stock, supplier, unit credits, and extended prices for requested quantities. Explain supplier release and lead times."
+  },
+  "coverage": {
+    "Help purchasing staff look up North Sound part IDs": {
+      "status": "partial",
+      "evidence": [
+        "199e33d88ce9d4c0",
+        "7c3f7283a4b80c65",
+        "3d748d58a7d8be75"
+      ],
+      "explanation": "The brief requests record retrieval and the corpus contains structured records.",
+      "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+      "tool": "csv_lookup"
+    },
+    "match equipment series and stock": {
+      "status": "partial",
+      "evidence": [
+        "199e33d88ce9d4c0",
+        "7c3f7283a4b80c65",
+        "3d748d58a7d8be75"
+      ],
+      "explanation": "The brief requests record retrieval and the corpus contains structured records.",
+      "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+      "tool": "csv_lookup"
+    },
+    "calculate extended prices for requested quantities": {
+      "status": "partial",
+      "evidence": [],
+      "explanation": "The brief explicitly requests arithmetic.",
+      "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+      "tool": "calculator"
+    },
+    "Explain supplier release and lead times": {
+      "status": "supported",
+      "evidence": [
+        "ead9c6208b139f3b"
+      ],
+      "explanation": "direct",
+      "restriction": "Answer only details explicitly present in retrieved evidence.",
+      "tool": null
+    },
+    "Refuse unsupported certifications": {
+      "status": "unsupported",
+      "evidence": [],
+      "explanation": "No passage identifies the requested subject. Similarity alone is insufficient.",
+      "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+      "tool": null
+    }
+  },
+  "kb": "chunks.json",
+  "kb_sha256": "0a342f1a4f1b45357687ba72012537e0de7b6d6153b972e9a24c767751ebc2ae",
+  "manifest": "document_manifest.json",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "model": "qwen-local",
+  "chunk_size": 800,
+  "overlap": 100,
+  "output_contract": "Answer.v1"
+}

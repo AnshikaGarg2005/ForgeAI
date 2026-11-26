@@ -1,0 +1,47 @@
+{
+  "Help purchasing staff look up North Sound part IDs": {
+    "status": "partial",
+    "evidence": [
+      "199e33d88ce9d4c0",
+      "7c3f7283a4b80c65",
+      "3d748d58a7d8be75"
+    ],
+    "explanation": "The brief requests record retrieval and the corpus contains structured records.",
+    "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+    "tool": "csv_lookup"
+  },
+  "match equipment series and stock": {
+    "status": "partial",
+    "evidence": [
+      "199e33d88ce9d4c0",
+      "7c3f7283a4b80c65",
+      "3d748d58a7d8be75"
+    ],
+    "explanation": "The brief requests record retrieval and the corpus contains structured records.",
+    "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+    "tool": "csv_lookup"
+  },
+  "calculate extended prices for requested quantities": {
+    "status": "partial",
+    "evidence": [],
+    "explanation": "The brief explicitly requests arithmetic.",
+    "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+    "tool": "calculator"
+  },
+  "Explain supplier release and lead times": {
+    "status": "supported",
+    "evidence": [
+      "ead9c6208b139f3b"
+    ],
+    "explanation": "direct",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Refuse unsupported certifications": {
+    "status": "unsupported",
+    "evidence": [],
+    "explanation": "No passage identifies the requested subject. Similarity alone is insufficient.",
+    "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+    "tool": null
+  }
+}

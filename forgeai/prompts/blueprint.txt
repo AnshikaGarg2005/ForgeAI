@@ -1,0 +1,1 @@
+Write agent INSTRUCTIONS in the imperative. Never summarize what sources say or state facts are missing. In system_prompt give only a short role and the required tone. Example form: "Assist the requested audience with its stated task. Use plain language." Facts, tool permissions and coverage restrictions are supplied separately by the host. Set top_k between 3 and 6. 

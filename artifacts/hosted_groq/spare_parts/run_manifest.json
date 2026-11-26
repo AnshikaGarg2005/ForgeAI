@@ -1,0 +1,12 @@
+{
+  "status": "finished",
+  "brief": "Help purchasing staff look up North Sound part IDs, match equipment series and stock, and calculate extended prices for requested quantities. Explain supplier release and lead times. Refuse unsupported certifications.\n",
+  "model": "openai/gpt-oss-20b",
+  "seed": 42,
+  "eval_hashes": {
+    "eval_development.jsonl": "0916fcdbc6636059bf57dee7f5bcbac48bed120ceca6acc9ee8fc8dd17aec8a4",
+    "eval_holdout.jsonl": "984fcd637f0bf5fc2953c474737f81acc056be31dc2453f2d74ba4a99eebed65"
+  },
+  "model_calls": 183,
+  "tokens": 89665
+}

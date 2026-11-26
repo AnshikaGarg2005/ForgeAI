@@ -1,0 +1,45 @@
+{
+  "Lookup part IDs and series": {
+    "status": "partial",
+    "evidence": [
+      "199e33d88ce9d4c0",
+      "7c3f7283a4b80c65",
+      "3d748d58a7d8be75"
+    ],
+    "explanation": "The brief requests record retrieval and the corpus contains structured records.",
+    "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+    "tool": "csv_lookup"
+  },
+  "Verify stock levels": {
+    "status": "supported",
+    "evidence": [
+      "3d748d58a7d8be75"
+    ],
+    "explanation": "Passage 1 lists a stock quantity of 14 for part NS-122, directly providing a stock level that can be verified.",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Calculate extended prices": {
+    "status": "partial",
+    "evidence": [],
+    "explanation": "The brief explicitly requests arithmetic.",
+    "restriction": "Use the authorized tool only with grounded inputs. Refuse missing record fields.",
+    "tool": "calculator"
+  },
+  "Explain supplier release and lead times": {
+    "status": "supported",
+    "evidence": [
+      "024298626530b019"
+    ],
+    "explanation": "Passage 7 states that Amber dispatches stocked lines within four business days after release, directly addressing supplier release and lead times.",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "Refuse unsupported certifications": {
+    "status": "unsupported",
+    "evidence": [],
+    "explanation": "No passage identifies the requested subject. Similarity alone is insufficient.",
+    "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+    "tool": null
+  }
+}

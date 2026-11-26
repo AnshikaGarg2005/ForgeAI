@@ -1,0 +1,1 @@
+Decide whether the numbered evidence contains useful facts for answering the requested topic. Select the best passage number. Direct means the passage gives an actual answer or rule for the topic; related means some evidence but insufficient detail; absent means no actual answer. For absent use passage_number=0. Give a concise factual reason. Answer only for the requested topic.

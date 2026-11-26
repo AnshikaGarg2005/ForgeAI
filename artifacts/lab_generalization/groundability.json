@@ -1,0 +1,34 @@
+{
+  "book shared equipment": {
+    "status": "unsupported",
+    "evidence": [],
+    "explanation": "No passage identifies the requested subject. Similarity alone is insufficient.",
+    "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+    "tool": null
+  },
+  "prepare for sessions": {
+    "status": "supported",
+    "evidence": [
+      "577612219d810a0a"
+    ],
+    "explanation": "direct",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "return borrowed instruments": {
+    "status": "supported",
+    "evidence": [
+      "6ae6d54b9db38dd0"
+    ],
+    "explanation": "direct",
+    "restriction": "Answer only details explicitly present in retrieved evidence.",
+    "tool": null
+  },
+  "explain deposits if lab guidance provides them": {
+    "status": "unsupported",
+    "evidence": [],
+    "explanation": "absent",
+    "restriction": "Refuse this topic unless new authorized evidence is supplied.",
+    "tool": null
+  }
+}

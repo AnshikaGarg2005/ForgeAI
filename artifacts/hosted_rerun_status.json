@@ -1,0 +1,15 @@
+{
+  "status": "incomplete",
+  "reason": "The latest current-source run produced an agent and evaluation splits, then Groq free-tier rate limiting exhausted the retry budget during baseline evaluation. It recorded 42 accounted calls and scored 2 development cases; its scorecard is incomplete.",
+  "resumable": false,
+  "local_model_servers": "stopped",
+  "previous_audited_run": "artifacts/hosted_groq",
+  "latest_current_source_attempt": "runs/6a2318b85134",
+  "latest_current_source_status": "budget_exhausted",
+  "required_for_current_source_acceptance": [
+    "A Groq quota reset or otherwise available free-tier rate limit",
+    "Both mandatory demo builds complete on the current source",
+    "Strict artifact audit of both runs",
+    "New comparison and archive"
+  ]
+}

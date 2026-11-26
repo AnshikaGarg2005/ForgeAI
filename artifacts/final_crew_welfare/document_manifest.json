@@ -1,0 +1,14 @@
+[
+  {
+    "source": "claims.pdf",
+    "sha256": "2b8dc450eeca14c085f9efb517f9893a8131a3b99a6a6aeeb9d15f893bf0cf49",
+    "status": "indexed",
+    "chunks": 1
+  },
+  {
+    "source": "welfare.pdf",
+    "sha256": "1825962de84c577f2a7dbacfcbde83b14ca4e224110723f615ec48c199a2eec7",
+    "status": "indexed",
+    "chunks": 1
+  }
+]

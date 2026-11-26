@@ -1,0 +1,12 @@
+{
+  "status": "finished",
+  "brief": "Help North Sound crew and shore staff understand welfare eligibility, leave, travel and reimbursement. Explain how to escalate claims and tell employees whether dental implants are covered.\n",
+  "model": "openai/gpt-oss-20b",
+  "seed": 42,
+  "eval_hashes": {
+    "eval_development.jsonl": "ca648c4a863b5cd500670e270d3d0efc8f293bd22a94e0ad8610c26870dba24b",
+    "eval_holdout.jsonl": "f9f60f7ca98229b58f5c1d28a8f67df0557eb37b1d2cd66aabaa7a30f660b70e"
+  },
+  "model_calls": 129,
+  "tokens": 52881
+}

@@ -1,0 +1,12 @@
+{
+  "status": "finished",
+  "brief": "Help campus researchers book shared equipment, prepare for their sessions and return borrowed instruments. Explain deposits only if the lab guidance provides them.\n",
+  "model": "qwen-local",
+  "seed": 42,
+  "eval_hashes": {
+    "eval_development.jsonl": "6ad4d0390dd087228db7585d29598ef15ac80ea9df1ea8fd84627885fe21ec1b",
+    "eval_holdout.jsonl": "ffdd4c78426656ab32f724807ab14a78014c3fb541b768831c8398d0fd5baced"
+  },
+  "model_calls": 60,
+  "tokens": 51088
+}

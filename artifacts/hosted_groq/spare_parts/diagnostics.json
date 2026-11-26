@@ -1,0 +1,26 @@
+{
+  "development": {
+    "cases": 20,
+    "scored_semantically": 18,
+    "grounded_verdicts": 18,
+    "correct_verdicts": 18,
+    "errors": 2,
+    "cases_with_facts": 16,
+    "all_expected_chunks_retrieved": 15,
+    "requires_tools": 5,
+    "required_tools_observed": 4,
+    "expected_refusals": 2,
+    "actual_refusals_on_expected": 2
+  },
+  "holdout": {
+    "cases": 5,
+    "scored_semantically": 5,
+    "grounded_verdicts": 5,
+    "correct_verdicts": 5,
+    "errors": 0,
+    "cases_with_facts": 4,
+    "all_expected_chunks_retrieved": 3,
+    "expected_refusals": 1,
+    "actual_refusals_on_expected": 1
+  }
+}
